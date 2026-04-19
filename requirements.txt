@@ -1,0 +1,9 @@
+streamlit>=1.35
+plotly>=5.20
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+gensim>=4.3
+umap-learn>=0.5
+datasets>=2.18
+pyarrow>=15.0
